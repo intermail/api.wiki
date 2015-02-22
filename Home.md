@@ -1,10 +1,10 @@
 # Target
 We want to define an interoperability API that enables mail providers to exchange keys and encrypted mails of their users:
 * The API can be used to retrieve public keys of all users of the targeted domain/provider.
-** It should not be possible to find out anything about the users of the targeted provider
+ * It should not be possible to find out anything about the users of the targeted provider
 * The API can be used to deliver secure messages including attachments
-** Messages should be encrypted completely (including subject line)
-** No meta data should be leaked
+ * Messages should be encrypted completely (including subject line)
+ * No meta data should be leaked
 * The API should ideally be focused on a very small set of algorithms
 
 # Participants
